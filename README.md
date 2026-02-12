@@ -4,7 +4,6 @@ A small Windows-friendly GUI tool to split each page of a PDF into equal horizon
 
 ## Features
 - GUI workflow: Open app → Select PDF → Choose part count (>=2) → Output.
-- Keeps page order top-to-bottom per source page: `1-1, 1-2, 1-3, 2-1, 2-2, 2-3, ...`.
 - Works offline; no cloud dependencies.
 
 ## Requirements (for running from source)
